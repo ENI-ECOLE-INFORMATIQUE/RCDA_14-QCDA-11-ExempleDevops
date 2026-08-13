@@ -24,3 +24,11 @@ Instructions pour contribuer au projet
 ## Licence
 Informations sur la licence du projet.
 
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
